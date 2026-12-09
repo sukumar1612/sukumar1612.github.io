@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sukumar Ganesan</title>
+  <meta name="description" content="Personal site of Sukumar Ganesan. The full site is on its way.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Sukumar Ganesan">
+  <meta property="og:description" content="Personal site of Sukumar Ganesan. The full site is on its way.">
+  <meta property="og:url" content="https://sukumar1612.github.io/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://sukumar1612.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23c2410c'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='36' font-weight='700' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #fffdf7;
+      --fg: #1b1b1f;
+      --muted: #5c5c66;
+      --accent: #c2410c;
+      --accent-ink: #ffffff;
+      --rule: #e8e3d6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #15161a;
+        --fg: #f2f1ec;
+        --muted: #a2a2ad;
+        --accent: #ff8a4c;
+        --accent-ink: #1b1b1f;
+        --rule: #2a2b31;
+      }
+    }
+    * { box-sizing: border-box; }
+    html {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 112.5%;
+      line-height: 1.6;
+      -webkit-text-size-adjust: 100%;
+    }
+    body { margin: 0; min-height: 100dvh; display: flex; flex-direction: column; }
+    main {
+      flex: 1;
+      width: min(100% - 3rem, 40rem);
+      margin: 0 auto;
+      padding: clamp(3rem, 12vh, 7rem) 0 3rem;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 2px solid currentColor;
+      border-radius: 999px;
+      padding: 0.15rem 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      font-size: clamp(2.6rem, 9vw, 4.75rem);
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+      margin: 0 0 1rem;
+    }
+    h1 .accent { color: var(--accent); }
+    p { margin: 0 0 1rem; max-width: 34rem; }
+    .lede { font-size: 1.25rem; }
+    .muted { color: var(--muted); }
+    .links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 2rem 0 0; padding: 0; list-style: none; }
+    .links a {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.7rem 1.25rem;
+      border-radius: 0.6rem;
+      border: 2px solid var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .links a.primary { background: var(--accent); color: var(--accent-ink); }
+    .links a:hover { filter: brightness(1.08); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    footer { border-top: 1px solid var(--rule); padding: 1.25rem 0; }
+    footer div { width: min(100% - 3rem, 40rem); margin: 0 auto; font-size: 0.9rem; color: var(--muted); }
+    footer a { color: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="tag">Under construction</span>
+    <h1>Hi, I'm <span class="accent">Sukumar</span>.</h1>
+    <p class="lede">This is my corner of the web. The real site is on its way.</p>
+    <p class="muted">Until then, you can find me in these two places.</p>
+    <ul class="links">
+      <li><a class="primary" rel="me" href="https://github.com/sukumar1612">GitHub</a></li>
+      <li><a rel="me" href="https://www.linkedin.com/in/sukumar-ganesan-09867419a/">LinkedIn</a></li>
+    </ul>
+  </main>
+  <footer>
+    <div>&copy; 2026 Sukumar Ganesan &middot; <a href="https://github.com/sukumar1612/sukumar1612.github.io">Source on GitHub</a></div>
+  </footer>
+</body>
+</html>
