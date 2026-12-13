@@ -99,9 +99,35 @@
       });
     };
 
-    // A short tick on devices that support it (Android Chrome); a no-op elsewhere.
-    var canBuzz = typeof navigator.vibrate === "function";
-    var buzz = function () { if (canBuzz) { try { navigator.vibrate(4); } catch (e) { /* ignore */ } } };
+    // Haptics. Android browsers expose navigator.vibrate. iOS browsers (all
+    // WebKit: Safari, Chrome, Brave) do not, but iOS 17.4+ plays the system
+    // tick whenever a native <input type="checkbox" switch> toggles, so we keep
+    // one off-screen and flip it from inside the user's gesture.
+    var canVibrate = typeof navigator.vibrate === "function";
+    var tick = null;
+    (function () {
+      var input = document.createElement("input");
+      input.type = "checkbox";
+      input.setAttribute("switch", "");
+      if (!("switch" in input)) { return; }
+      var label = document.createElement("label");
+      label.setAttribute("aria-hidden", "true");
+      label.style.cssText = "position:fixed;left:-9999px;top:0;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none";
+      input.tabIndex = -1;
+      label.appendChild(input);
+      document.body.appendChild(label);
+      tick = function () { label.click(); };
+    })();
+    var lastBuzz = 0;
+    var buzz = function () {
+      var now = Date.now();
+      if (now - lastBuzz < 40) { return; }
+      lastBuzz = now;
+      try {
+        if (canVibrate) { navigator.vibrate(4); }
+        if (tick) { tick(); }
+      } catch (e) { /* no haptics on this device */ }
+    };
 
     var moveTo = function (mins, haptic) {
       mins = Math.round(mins / STEP) * STEP;
