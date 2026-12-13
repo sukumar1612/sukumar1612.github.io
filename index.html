@@ -4,104 +4,227 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sukumar Ganesan</title>
-  <meta name="description" content="Personal site of Sukumar Ganesan. The full site is on its way.">
-  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Sukumar Ganesan builds software that reads the body through wearables so care can begin before anything is wrong. Engineer at NUS Health Informatics Research Lab, MComp (AI) student.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0e141b">
   <meta property="og:title" content="Sukumar Ganesan">
-  <meta property="og:description" content="Personal site of Sukumar Ganesan. The full site is on its way.">
+  <meta property="og:description" content="Preventive healthcare through wearables: pipelines, apps and longevity models.">
   <meta property="og:url" content="https://sukumar1612.github.io/">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://sukumar1612.github.io/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23c2410c'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='36' font-weight='700' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
-  <style>
-    :root {
-      --bg: #fffdf7;
-      --fg: #1b1b1f;
-      --muted: #5c5c66;
-      --accent: #c2410c;
-      --accent-ink: #ffffff;
-      --rule: #e8e3d6;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #15161a;
-        --fg: #f2f1ec;
-        --muted: #a2a2ad;
-        --accent: #ff8a4c;
-        --accent-ink: #1b1b1f;
-        --rule: #2a2b31;
-      }
-    }
-    * { box-sizing: border-box; }
-    html {
-      background: var(--bg);
-      color: var(--fg);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 112.5%;
-      line-height: 1.6;
-      -webkit-text-size-adjust: 100%;
-    }
-    body { margin: 0; min-height: 100dvh; display: flex; flex-direction: column; }
-    main {
-      flex: 1;
-      width: min(100% - 3rem, 40rem);
-      margin: 0 auto;
-      padding: clamp(3rem, 12vh, 7rem) 0 3rem;
-    }
-    .tag {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      border: 2px solid currentColor;
-      border-radius: 999px;
-      padding: 0.15rem 0.75rem;
-      margin-bottom: 1.5rem;
-    }
-    h1 {
-      font-size: clamp(2.6rem, 9vw, 4.75rem);
-      line-height: 1.02;
-      letter-spacing: -0.02em;
-      font-weight: 800;
-      margin: 0 0 1rem;
-    }
-    h1 .accent { color: var(--accent); }
-    p { margin: 0 0 1rem; max-width: 34rem; }
-    .lede { font-size: 1.25rem; }
-    .muted { color: var(--muted); }
-    .links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 2rem 0 0; padding: 0; list-style: none; }
-    .links a {
-      display: inline-flex;
-      align-items: center;
-      padding: 0.7rem 1.25rem;
-      border-radius: 0.6rem;
-      border: 2px solid var(--accent);
-      color: var(--accent);
-      font-weight: 600;
-      text-decoration: none;
-    }
-    .links a.primary { background: var(--accent); color: var(--accent-ink); }
-    .links a:hover { filter: brightness(1.08); }
-    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-    footer { border-top: 1px solid var(--rule); padding: 1.25rem 0; }
-    footer div { width: min(100% - 3rem, 40rem); margin: 0 auto; font-size: 0.9rem; color: var(--muted); }
-    footer a { color: inherit; }
-  </style>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230e141b'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='%23f5b544' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  <main>
-    <span class="tag">Under construction</span>
-    <h1>Hi, I'm <span class="accent">Sukumar</span>.</h1>
-    <p class="lede">This is my corner of the web. The real site is on its way.</p>
-    <p class="muted">Until then, you can find me in these two places.</p>
-    <ul class="links">
-      <li><a class="primary" rel="me" href="https://github.com/sukumar1612">GitHub</a></li>
-      <li><a rel="me" href="https://www.linkedin.com/in/sukumar-ganesan-09867419a/">LinkedIn</a></li>
-    </ul>
-  </main>
-  <footer>
-    <div>&copy; 2026 Sukumar Ganesan &middot; <a href="https://github.com/sukumar1612/sukumar1612.github.io">Source on GitHub</a></div>
-  </footer>
+
+<header class="site-header">
+  <div class="wrap">
+  <a href="#top" class="brand mono">sukumar1612</a>
+  <nav aria-label="Site">
+    <a href="#work">Work</a>
+    <a href="#now">Now</a>
+    <a href="#join">Writing</a>
+    <a class="strong" target="_blank" rel="me noopener" href="https://www.linkedin.com/in/sukumar-ganesan-09867419a/">LinkedIn</a>
+    <a class="strong" target="_blank" rel="me noopener" href="https://github.com/sukumar1612">GitHub</a>
+  </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <section class="hero" aria-labelledby="h-prevent">
+    <div class="hero-text">
+      <p class="mono">01 / Preventive healthcare</p>
+      <h1 id="h-prevent">The best time to see a doctor is a year before you need one.</h1>
+      <p class="lede soft">I'm Sukumar, an engineer and AI master's student at the National University of Singapore. I work on software that reads the body continuously, through the devices people already wear, so that care can begin before anything is wrong.</p>
+      <div class="byline">
+        <figure class="pic portrait"><img src="assets/portrait.jpg" alt="Sukumar Ganesan"><span class="pic-label">Photo</span></figure>
+        <p class="mono plain">Research Assistant, Health Informatics Research Lab<br>MComp (AI), NUS &middot; Singapore</p>
+      </div>
+      <div class="actions">
+        <a class="btn primary" target="_blank" rel="me noopener" href="https://www.linkedin.com/in/sukumar-ganesan-09867419a/">Connect on LinkedIn</a>
+        <a class="btn ghost" target="_blank" rel="me noopener" href="https://github.com/sukumar1612">Follow on GitHub</a>
+      </div>
+    </div>
+
+    <div class="panel grid-bg signals" data-signals>
+      <div class="signals-head">
+        <div class="tabs" role="tablist" aria-label="Signal">
+          <button class="tab" type="button" role="tab" data-metric="glucose" aria-selected="true">Glucose</button>
+          <button class="tab" type="button" role="tab" data-metric="hr" aria-selected="false">Heart rate</button>
+          <button class="tab" type="button" role="tab" data-metric="steps" aria-selected="false">Steps</button>
+        </div>
+        <span class="mono" style="font-size: 11px"><span class="live" aria-hidden="true"></span>Illustrative day</span>
+      </div>
+      <p class="readout" aria-live="polite"><strong data-value>9.1</strong><span class="mono plain"><span data-unit>mmol/L</span> at <span data-time>20:00</span></span></p>
+      <div class="chart">
+        <svg viewBox="0 0 600 180" aria-hidden="true">
+          <line class="gridline" x1="0" y1="20" x2="600" y2="20"></line>
+          <line class="gridline" x1="0" y1="85" x2="600" y2="85"></line>
+          <line class="gridline" x1="0" y1="150" x2="600" y2="150"></line>
+          <path class="area" d=""></path>
+          <path class="trace" d=""></path>
+          <line class="cursor" x1="0" y1="20" x2="0" y2="150"></line>
+          <circle class="dot" cx="0" cy="0" r="5"></circle>
+          <text x="2" y="14" data-ymax>11</text>
+          <text x="2" y="166" data-ymin>3</text>
+        </svg>
+        <div class="scrub" tabindex="0" role="slider" aria-label="Time of day" aria-valuemin="0" aria-valuemax="1380" aria-valuenow="1200" aria-valuetext="20:00"></div>
+      </div>
+      <div class="axis mono"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+    </div>
+  </section>
+
+  <section class="chapter" aria-labelledby="h-wear">
+    <div class="chapter-label">
+      <p class="mono">02 / Through wearables</p>
+      <p class="muted small">Six platforms, one record per person.</p>
+    </div>
+    <div class="chapter-body">
+      <h2 id="h-wear">A clinic visit is a snapshot. A watch is the film.</h2>
+      <p class="soft measure">A blood test tells you about one morning. A smartwatch and a glucose sensor tell you about every night's sleep, every walk, every meal and what it did to your blood sugar, for years. The hard part is not collecting it. Each vendor exports differently, timestamps drift, and two devices will happily report the same hour twice. My work has been to make all of that arrive as one honest record.</p>
+      <div class="devices">
+        <div class="panel device">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect class="soft" x="22" y="4" width="20" height="10" rx="3"></rect><rect class="soft" x="22" y="50" width="20" height="10" rx="3"></rect><rect class="ink" x="14" y="14" width="36" height="36" rx="9"></rect><path class="accent" d="M20 34 h7 l3 -8 l4 14 l3 -6 h11"></path></svg>
+          <strong>Smartwatch</strong>
+          <span class="mono">Apple Watch &middot; Garmin &middot; Fitbit</span>
+        </div>
+        <div class="panel device">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle class="ink" cx="32" cy="32" r="24"></circle><circle class="soft" cx="32" cy="32" r="12"></circle><circle class="fill-accent" cx="32" cy="32" r="3"></circle><path class="accent" d="M32 32 v22"></path></svg>
+          <strong>Glucose sensor</strong>
+          <span class="mono">Dexcom &middot; Sinocare CGM</span>
+        </div>
+        <div class="panel device">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect class="ink" x="18" y="4" width="28" height="56" rx="6"></rect><rect class="fill-soft" x="27" y="8" width="10" height="3" rx="1.5"></rect><rect class="fill-rule" x="24" y="22" width="16" height="4" rx="1"></rect><rect class="fill-rule" x="24" y="30" width="16" height="4" rx="1"></rect><rect class="fill-accent" x="24" y="38" width="10" height="4" rx="1"></rect></svg>
+          <strong>Phone health store</strong>
+          <span class="mono">HealthKit &middot; Health Connect</span>
+        </div>
+        <div class="panel device">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect class="ink" x="8" y="22" width="48" height="20" rx="10"></rect><path class="soft" d="M32 42 v10 q0 6 6 6 h8"></path><rect class="soft" x="46" y="54" width="12" height="8" rx="2"></rect><path class="accent" d="M18 32 h8 l2 -4 l3 8 l2 -4 h7"></path></svg>
+          <strong>Blood pressure</strong>
+          <span class="mono">Garmin Index</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="work" aria-labelledby="h-work">
+    <div class="chapter-label">
+      <p class="mono">03 / The work</p>
+      <p class="muted small">Two apps for people living with Type 2 diabetes, three years apart, same conviction.</p>
+    </div>
+    <div class="chapter-body">
+      <h2 id="h-work">Goodbot, then Empowering.</h2>
+      <article class="panel job">
+        <div class="job-text">
+          <div class="job-meta mono"><span class="org">Goodbot</span><span>2023 to 2025 &middot; intern, then lead full-stack developer</span></div>
+          <p class="soft">I joined as an intern and ended up leading the data side. I built the BigQuery and Cloud Storage pipelines that take in Apple HealthKit exports, added Garmin and Dexcom, and wrote the PostgreSQL APIs for workouts, sleep, meals, blood pressure and glucose. On the phone, I built the CGM dashboards in Swift Charts that showed people how last night's dinner looked in this morning's glucose curve.</p>
+        </div>
+      </article>
+      <article class="panel job">
+        <div class="job-text">
+          <div class="job-meta mono"><span class="org">Empowering &middot; NUS HIRL</span><span>2025 to now &middot; lead engineer</span></div>
+          <p class="soft">At HIRL I rebuilt the wearable ingestion pipeline so it costs 95% less and holds up for around 100,000 users. I led the CASA AL1 security certification and Google OAuth verification that unlocked restricted Health API scopes, brought in Fitbit and Sinocare alongside HealthKit and Health Connect, and wrote the logic that merges and deduplicates overlapping records. Along the way: a Gemini agentic chatbot, better food recognition for meal logging, a move from Flask to FastAPI and from MongoDB to SQL on Amazon RDS, and two interns to mentor.</p>
+        </div>
+      </article>
+      <p class="muted small">Earlier: Cloudwiry, where AWS billing analysis I built cut client cloud spend by 10%. At PSG Tech I led the Full Stack Coding Club.</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="now" aria-labelledby="h-now">
+    <div class="chapter-label">
+      <p class="mono">04 / Pipeline, then models</p>
+      <p class="muted small">Click a stage to follow the data.</p>
+    </div>
+    <div class="chapter-body" data-pipeline>
+      <h2 id="h-now">The plumbing was never the point.</h2>
+      <p class="soft measure">A clean, cheap, multi-device stream of physiological data is only interesting for what you can learn from it. That is what I'm doing now: longevity modelling and Large Sensor Models, trained on multimodal wearable data, to represent how a person's body is trending and to catch decline while there is still time to change it.</p>
+      <div class="stages">
+        <button class="stage" type="button" aria-pressed="false"
+          data-title="Six platforms, six dialects"
+          data-body="Apple HealthKit and Google Health Connect on the phone, Fitbit through the Google Health API, Garmin watches and blood pressure monitors, Dexcom and Sinocare CGMs. Each arrives in its own format, cadence and time zone.">
+          <span class="mono">01</span><strong>Devices</strong><span>6 platforms</span>
+        </button>
+        <button class="stage" type="button" aria-pressed="false"
+          data-title="Cheap enough to run for everyone"
+          data-body="Rebuilt at HIRL so the stream costs 95% less than before and holds up for around 100,000 users. At Goodbot this was BigQuery and Cloud Storage for HealthKit exports.">
+          <span class="mono">02</span><strong>Ingestion</strong><span>queue and storage</span>
+        </button>
+        <button class="stage" type="button" aria-pressed="true"
+          data-title="When two devices disagree"
+          data-body="A watch and a phone will both report the same hour of steps. Adjudication logic decides which source wins for each signal, merges the rest and drops the duplicates, so nobody is told they slept twice.">
+          <span class="mono">03</span><strong>Adjudication</strong><span>merge and dedupe</span>
+        </button>
+        <button class="stage" type="button" aria-pressed="false"
+          data-title="A single timeline you can trust"
+          data-body="Glucose, sleep, heart rate, movement, blood pressure and meals on one clock per person. The apps, the coaches and the models all read from here.">
+          <span class="mono">04</span><strong>One record</strong><span>per person</span>
+        </button>
+        <button class="stage" type="button" aria-pressed="false"
+          data-title="Now: models of how we age"
+          data-body="Longevity modelling and Large Sensor Models trained on the multimodal record, to represent how a body is trending and catch decline early enough to change it.">
+          <span class="mono">05</span><strong>Models</strong><span>longevity, LSM</span>
+        </button>
+      </div>
+      <div class="panel stage-detail" aria-live="polite">
+        <h3 data-stage-title>When two devices disagree</h3>
+        <p class="soft" data-stage-body>A watch and a phone will both report the same hour of steps. Adjudication logic decides which source wins for each signal, merges the rest and drops the duplicates, so nobody is told they slept twice.</p>
+      </div>
+      <div class="mini-charts">
+        <div class="panel mini">
+          <span class="mono">Ingestion cost per month, relative</span>
+          <svg viewBox="0 0 300 90" role="img" aria-label="Pipeline cost before the rebuild 100, after 5">
+            <rect class="bar-before" x="0" y="10" width="300" height="24" rx="3"></rect>
+            <text x="8" y="27" font-size="12">Before rebuild &middot; 100</text>
+            <rect class="bar-after" x="0" y="50" width="15" height="24" rx="3"></rect>
+            <text x="24" y="67" font-size="12">After &middot; 5</text>
+          </svg>
+          <span class="caption">Same data, 95% less spend, sized for about 100,000 users.</span>
+        </div>
+        <div class="panel mini">
+          <span class="mono">Why longevity models, in one sketch</span>
+          <svg viewBox="0 0 300 110" aria-hidden="true">
+            <line class="baseline" x1="10" y1="95" x2="290" y2="95"></line>
+            <path class="late" d="M10 25 C 90 28, 150 36, 200 60 S 260 90, 290 92"></path>
+            <path class="early" d="M10 25 C 90 28, 150 33, 200 40 S 260 52, 290 60"></path>
+            <circle class="mark" cx="150" cy="33" r="4"></circle>
+            <text x="130" y="22" font-size="10">signal seen early</text>
+            <text class="muted" x="12" y="106" font-size="10">age 30</text>
+            <text class="muted" x="252" y="106" font-size="10">age 80</text>
+            <text class="muted" x="200" y="80" font-size="10">late diagnosis</text>
+          </svg>
+          <span class="caption">Illustrative, not data. The gap between the two lines is the whole point.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="join" aria-labelledby="h-join">
+    <div class="chapter-label">
+      <p class="mono">05 / Join me</p>
+      <p class="muted small">Notes from the work and the detours.</p>
+    </div>
+    <div class="chapter-body">
+      <h2 id="h-join">Come for the health work. Stay for the tangents.</h2>
+      <p class="soft measure">I write here about what I'm building, and about the detours I can't resist: reinforcement learning that decides when a coding agent should re-read its own context, hidden Markov models that steer a language model's output, transformers for trading, a MapReduce framework built from nothing.</p>
+      <ul class="posts">
+        <li><a href="#join">Re-TRACE: steering language models with second-order hidden Markov models</a><span class="mono">CS5340 best project</span></li>
+        <li><a href="#join">ContextOS: teaching coding agents when to summarise their context</a><span class="mono">CS5446</span></li>
+        <li><a target="_blank" rel="noopener" href="https://medium.com/@ganesansukumarwork/implementation-of-a-simple-distributed-map-reduce-framework-built-on-python-575b1a5025d8">A distributed MapReduce framework in Python</a><span class="mono">Medium</span></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap site-footer mono plain">
+  <span>&copy; 2026 Sukumar Ganesan &middot; Singapore</span>
+  <a target="_blank" rel="noopener" href="https://github.com/sukumar1612/sukumar1612.github.io">Source on GitHub</a>
+</footer>
+
+<script src="js/site.js"></script>
 </body>
 </html>
