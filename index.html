@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/site.css?v=5">
 </head>
 <body>
 
@@ -37,44 +37,43 @@
 
   <section class="hero" aria-labelledby="h-prevent">
     <div class="hero-text">
-      <p class="mono">01 / Preventive healthcare</p>
+      <p class="mono eyebrow">01 / Preventive healthcare</p>
       <h1 id="h-prevent">The best time to see a doctor is a year before you need one.</h1>
       <p class="lede soft">I'm Sukumar, an engineer and AI master's student at the National University of Singapore. I work on software that reads the body continuously, through the devices people already wear, so that care can begin before anything is wrong.</p>
-      <div class="byline">
-        <figure class="pic portrait"><img src="assets/portrait.jpg" alt="Sukumar Ganesan"><span class="pic-label">Photo</span></figure>
-        <p class="mono plain">Research Assistant, Health Informatics Research Lab<br>MComp (AI), NUS &middot; Singapore</p>
+      <p class="byline mono plain">Research Assistant, Health Informatics Research Lab<br>MComp (AI), NUS &middot; Singapore</p>
+    </div>
+
+    <div class="hero-side">
+      <div class="panel grid-bg signals" data-signals>
+        <div class="signals-head">
+          <div class="tabs" role="tablist" aria-label="Signal">
+            <button class="tab" type="button" role="tab" data-metric="glucose" aria-selected="true">Glucose</button>
+            <button class="tab" type="button" role="tab" data-metric="hr" aria-selected="false">Heart rate</button>
+            <button class="tab" type="button" role="tab" data-metric="steps" aria-selected="false">Steps</button>
+          </div>
+          <span class="mono live-tag"><span class="live" aria-hidden="true"></span>Illustrative day</span>
+        </div>
+        <p class="readout" aria-live="polite"><strong data-value>9.1</strong><span class="mono plain"><span data-unit>mmol/L</span> at <span data-time>20:00</span></span></p>
+        <div class="chart">
+          <svg viewBox="0 0 600 180" aria-hidden="true">
+            <line class="gridline" x1="0" y1="20" x2="600" y2="20"></line>
+            <line class="gridline" x1="0" y1="85" x2="600" y2="85"></line>
+            <line class="gridline" x1="0" y1="150" x2="600" y2="150"></line>
+            <path class="area" d=""></path>
+            <path class="trace" d=""></path>
+            <line class="cursor" x1="0" y1="20" x2="0" y2="150"></line>
+            <circle class="dot" cx="0" cy="0" r="5"></circle>
+            <text x="2" y="14" data-ymax>11</text>
+            <text x="2" y="166" data-ymin>3</text>
+          </svg>
+          <div class="scrub" tabindex="0" role="slider" aria-label="Time of day" aria-valuemin="0" aria-valuemax="1380" aria-valuenow="1200" aria-valuetext="20:00"></div>
+        </div>
+        <div class="axis mono"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
       </div>
       <div class="actions">
         <a class="btn primary" target="_blank" rel="me noopener" href="https://www.linkedin.com/in/sukumar-ganesan-09867419a/">Connect on LinkedIn</a>
         <a class="btn ghost" target="_blank" rel="me noopener" href="https://github.com/sukumar1612">Follow on GitHub</a>
       </div>
-    </div>
-
-    <div class="panel grid-bg signals" data-signals>
-      <div class="signals-head">
-        <div class="tabs" role="tablist" aria-label="Signal">
-          <button class="tab" type="button" role="tab" data-metric="glucose" aria-selected="true">Glucose</button>
-          <button class="tab" type="button" role="tab" data-metric="hr" aria-selected="false">Heart rate</button>
-          <button class="tab" type="button" role="tab" data-metric="steps" aria-selected="false">Steps</button>
-        </div>
-        <span class="mono" style="font-size: 11px"><span class="live" aria-hidden="true"></span>Illustrative day</span>
-      </div>
-      <p class="readout" aria-live="polite"><strong data-value>9.1</strong><span class="mono plain"><span data-unit>mmol/L</span> at <span data-time>20:00</span></span></p>
-      <div class="chart">
-        <svg viewBox="0 0 600 180" aria-hidden="true">
-          <line class="gridline" x1="0" y1="20" x2="600" y2="20"></line>
-          <line class="gridline" x1="0" y1="85" x2="600" y2="85"></line>
-          <line class="gridline" x1="0" y1="150" x2="600" y2="150"></line>
-          <path class="area" d=""></path>
-          <path class="trace" d=""></path>
-          <line class="cursor" x1="0" y1="20" x2="0" y2="150"></line>
-          <circle class="dot" cx="0" cy="0" r="5"></circle>
-          <text x="2" y="14" data-ymax>11</text>
-          <text x="2" y="166" data-ymin>3</text>
-        </svg>
-        <div class="scrub" tabindex="0" role="slider" aria-label="Time of day" aria-valuemin="0" aria-valuemax="1380" aria-valuenow="1200" aria-valuetext="20:00"></div>
-      </div>
-      <div class="axis mono"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
     </div>
   </section>
 
@@ -228,6 +227,6 @@
   <a target="_blank" rel="noopener" href="https://github.com/sukumar1612/sukumar1612.github.io">Source on GitHub</a>
 </footer>
 
-<script src="js/site.js"></script>
+<script src="js/site.js?v=5"></script>
 </body>
 </html>

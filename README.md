@@ -6,8 +6,7 @@ The site tells one story in five parts: preventive healthcare, through wearables
 
 Plain HTML, CSS and JavaScript, no build step. Edit the files, commit, push to `main`, and the change is live in about a minute.
 
-- `index.html` is the page. `css/site.css` holds the palette, type and layout. `js/site.js` runs the signals chart, the pipeline stages and the picture-slot fallbacks.
-- `assets/` is for the portrait and app screenshots; see `assets/README.md` for the expected file names.
+- `index.html` is the page. `css/site.css` holds the palette, type and layout. `js/site.js` runs the signals chart (with haptics) and the pipeline stages.
 - `404.html` is served for unknown paths.
 - `.nojekyll` tells GitHub Pages to serve the files as they are instead of running them through Jekyll.
 

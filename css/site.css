@@ -81,20 +81,16 @@ button { font: inherit; color: inherit; }
 
 main.wrap { flex: 1; display: flex; flex-direction: column; gap: 72px; padding-top: 48px; padding-bottom: 112px; }
 
-/* Hero */
+/* Hero: text left, chart + buttons right. On phones both columns dissolve
+   (display: contents) and the pieces are ordered per hero variant. */
 .hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 40px; align-items: start; }
 .hero-text { display: flex; flex-direction: column; gap: 28px; }
+.hero-side { display: flex; flex-direction: column; gap: 16px; }
 .hero h1 { font-size: clamp(40px, 5vw, 60px); line-height: 1.02; }
 .lede { font-size: 20px; max-width: 40ch; }
-.byline { display: flex; align-items: center; gap: 16px; }
-.byline p { font-size: 13px; line-height: 1.6; }
-
-/* Picture slots: show the image when it exists, a labelled panel when it doesn't */
-.pic { position: relative; overflow: hidden; background: var(--panel); border: 1px solid var(--rule); display: flex; align-items: center; justify-content: center; color: var(--muted); font-family: var(--mono); font-size: 11px; text-align: center; padding: 8px; flex-shrink: 0; }
-.pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.pic.missing img { display: none; }
-.pic:not(.missing) .pic-label { display: none; }
-.pic.portrait { width: 64px; height: 64px; border-radius: 50%; }
+.byline { font-size: 13px; line-height: 1.6; }
+.hero-side .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.hero-side .btn { justify-content: center; }
 
 /* Signals chart */
 .signals { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
@@ -224,8 +220,20 @@ main.wrap { flex: 1; display: flex; flex-direction: column; gap: 72px; padding-t
   .mini { padding: 16px; }
   .posts a { font-size: 20px; }
   .btn { min-height: 44px; }
-  .hero .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .hero .btn { justify-content: center; padding-left: 8px; padding-right: 8px; font-size: 15px; white-space: nowrap; }
+  .hero { display: flex; flex-direction: column; gap: 24px; }
+  .hero-text, .hero-side { display: contents; }
+  .hero-side .actions { gap: 10px; }
+  .hero-side .btn { padding-left: 8px; padding-right: 8px; font-size: 15px; white-space: nowrap; }
+  /* Lead with the signal: compact chart under the header, then the words */
+  .signals { order: 1; padding: 12px; }
+  .signals .live-tag { display: none; }
+  .signals .readout strong { font-size: 30px; }
+  .signals .chart svg { max-height: 120px; }
+  .eyebrow { order: 2; }
+  .hero h1 { order: 3; }
+  .lede { order: 4; }
+  .actions { order: 5; }
+  .byline { order: 6; }
   .credo { padding: 22px 0; }
 }
 @media (max-width: 520px) {

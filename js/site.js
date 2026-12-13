@@ -179,12 +179,4 @@
       });
     });
   }
-
-  // ---- Picture slots --------------------------------------------------------
-  document.querySelectorAll(".pic img").forEach(function (img) {
-    var slot = img.parentNode;
-    var missing = function () { slot.classList.add("missing"); };
-    if (img.complete && img.naturalWidth === 0) { missing(); }
-    img.addEventListener("error", missing);
-  });
 })();
