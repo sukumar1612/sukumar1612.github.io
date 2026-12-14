@@ -1,5 +1,4 @@
-// Interactive pieces: the signals chart in the hero, the pipeline stages,
-// and picture slots that fall back to a label when an image is missing.
+// Interactive pieces: the signals chart in the hero and the pipeline stages.
 (function () {
   "use strict";
 
