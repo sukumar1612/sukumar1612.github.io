@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css?v=6">
+  <link rel="stylesheet" href="css/site.css?v=7">
 </head>
 <body>
 
@@ -126,7 +126,7 @@
       <article class="panel job">
         <div class="job-text">
           <div class="job-meta mono"><span class="org">Empowering &middot; NUS HIRL</span><span>2025 to now &middot; lead engineer</span></div>
-          <p class="soft">At HIRL I rebuilt the wearable ingestion pipeline so it costs 95% less and holds up for around 100,000 users. I led the CASA AL1 security certification and Google OAuth verification that unlocked restricted Health API scopes, brought in Fitbit and Sinocare alongside HealthKit and Health Connect, and wrote the logic that merges and deduplicates overlapping records. Along the way: a Gemini agentic chatbot, better food recognition for meal logging, a move from Flask to FastAPI and from MongoDB to SQL on Amazon RDS, and two interns to mentor.</p>
+          <p class="soft">At HIRL I rebuilt the wearable ingestion pipeline so it costs 95% less and holds up for around 100,000 users. I led the CASA AL1 security certification and Google OAuth verification that unlocked restricted Health API scopes, brought in Fitbit and Sinocare alongside HealthKit and Health Connect, and wrote the logic that merges and deduplicates overlapping records, published as <a target="_blank" rel="noopener" href="https://openreview.net/forum?id=Lb9Jvv4hEZ">Chronome</a> at IEEE BHI 2026. Along the way: a Gemini agentic chatbot, better food recognition for meal logging, a move from Flask to FastAPI and from MongoDB to SQL on Amazon RDS, and two interns to mentor.</p>
         </div>
       </article>
       <p class="muted small">Earlier: Cloudwiry, where AWS billing analysis I built cut client cloud spend by 10%. At PSG Tech I led the Full Stack Coding Club.</p>
@@ -154,7 +154,9 @@
         </button>
         <button class="stage" type="button" aria-pressed="true"
           data-title="When two devices disagree"
-          data-body="A watch and a phone will both report the same hour of steps. Adjudication logic decides which source wins for each signal, merges the rest and drops the duplicates, so nobody is told they slept twice.">
+          data-body="A watch and a phone will both report the same hour of steps. Adjudication logic decides which source wins for each signal, merges the rest and drops the duplicates, so nobody is told they slept twice. I wrote this layer up as Chronome: the rules are explicit, replaceable and recomputed when late data arrives, and they matched the platforms' own daily totals on 98% of step days and every sleep day."
+          data-link="https://openreview.net/forum?id=Lb9Jvv4hEZ"
+          data-link-label="Read the paper: Chronome, IEEE BHI 2026">
           <span class="mono">03</span><strong>Adjudication</strong><span>merge and dedupe</span>
         </button>
         <button class="stage" type="button" aria-pressed="false"
@@ -170,7 +172,8 @@
       </div>
       <div class="panel stage-detail" aria-live="polite">
         <h3 data-stage-title>When two devices disagree</h3>
-        <p class="soft" data-stage-body>A watch and a phone will both report the same hour of steps. Adjudication logic decides which source wins for each signal, merges the rest and drops the duplicates, so nobody is told they slept twice.</p>
+        <p class="soft" data-stage-body>A watch and a phone will both report the same hour of steps. Adjudication logic decides which source wins for each signal, merges the rest and drops the duplicates, so nobody is told they slept twice. I wrote this layer up as Chronome: the rules are explicit, replaceable and recomputed when late data arrives, and they matched the platforms' own daily totals on 98% of step days and every sleep day.</p>
+        <a class="stage-link" data-stage-link target="_blank" rel="noopener" href="https://openreview.net/forum?id=Lb9Jvv4hEZ">Read the paper: Chronome, IEEE BHI 2026</a>
       </div>
       <div class="mini-charts">
         <div class="panel mini">
@@ -206,15 +209,16 @@
 
   <section class="chapter" id="join" aria-labelledby="h-join">
     <div class="chapter-label">
-      <p class="mono">05 / Join me</p>
-      <p class="muted small">Notes from the work and the detours.</p>
+      <p class="mono">05 / AI safety, and healthcare that acts early</p>
+      <p class="muted small">Two interests. Neither is the side project.</p>
     </div>
     <div class="chapter-body">
-      <h2 id="h-join">Come for the health work. Stay for the tangents.</h2>
-      <p class="soft measure">I write here about what I'm building, and about the detours I can't resist: reinforcement learning that decides when a coding agent should re-read its own context, hidden Markov models that steer a language model's output, transformers for trading, a MapReduce framework built from nothing.</p>
+      <h2 id="h-join">Two things I want to work on.</h2>
+      <p class="soft measure">AI safety: evaluations that show what increasingly capable agents can do and whether their misbehaviour would be caught, and the control methods that follow from what those evaluations find. And proactive healthcare: catching problems before they become diagnoses. The AI side so far: at HIRL I build the evaluation suite for a production healthcare agent, graded cases for quality and for safe behaviour, scored with a rubric and a model judge calibrated against human labels, run on every release. With five classmates I trained controllers that decide when a coding agent should summarise its own context, evaluated them on SWE-Gym, and reported the result as the trade-off it turned out to be. Before that, hidden Markov surrogates that steer a language model's output while it decodes. I write about both here.</p>
       <ul class="posts">
+        <li><a target="_blank" rel="noopener" href="https://github.com/sukumar1612/contextos">ContextOS: learning when a coding agent should summarise its context</a><span class="mono">CS5446 &middot; GitHub</span></li>
         <li><a href="#join">Re-TRACE: steering language models with second-order hidden Markov models</a><span class="mono">CS5340 best project</span></li>
-        <li><a href="#join">ContextOS: teaching coding agents when to summarise their context</a><span class="mono">CS5446</span></li>
+        <li><a target="_blank" rel="noopener" href="https://openreview.net/forum?id=Lb9Jvv4hEZ">Chronome: wearable data adjudication for maintaining clinical trajectories</a><span class="mono">IEEE BHI 2026</span></li>
         <li><a target="_blank" rel="noopener" href="https://medium.com/@ganesansukumarwork/implementation-of-a-simple-distributed-map-reduce-framework-built-on-python-575b1a5025d8">A distributed MapReduce framework in Python</a><span class="mono">Medium</span></li>
       </ul>
     </div>
@@ -227,6 +231,6 @@
   <a target="_blank" rel="noopener" href="https://github.com/sukumar1612/sukumar1612.github.io">Source on GitHub</a>
 </footer>
 
-<script src="js/site.js?v=5"></script>
+<script src="js/site.js?v=6"></script>
 </body>
 </html>

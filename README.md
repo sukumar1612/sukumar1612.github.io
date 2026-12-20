@@ -2,7 +2,7 @@
 
 Source for my personal site, served by GitHub Pages at https://sukumar1612.github.io.
 
-The site tells one story in five parts: preventive healthcare, through wearables, the apps I've built for it (Goodbot, then Empowering at NUS HIRL), the data pipeline that became the base for longevity models, and an invitation to follow along, tangents included.
+The site tells one story in five parts: preventive healthcare, through wearables, the apps I've built for it (Goodbot, then Empowering at NUS HIRL), the data pipeline that became the base for longevity models, and the AI safety work that sits alongside it.
 
 Plain HTML, CSS and JavaScript, no build step. Edit the files, commit, push to `main`, and the change is live in about a minute.
 

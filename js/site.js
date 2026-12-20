@@ -170,11 +170,21 @@
     var stages = pipeline.querySelectorAll(".stage");
     var title = pipeline.querySelector("[data-stage-title]");
     var body = pipeline.querySelector("[data-stage-body]");
+    var link = pipeline.querySelector("[data-stage-link]");
     stages.forEach(function (s) {
       s.addEventListener("click", function () {
         stages.forEach(function (o) { o.setAttribute("aria-pressed", o === s ? "true" : "false"); });
         title.textContent = s.dataset.title;
         body.textContent = s.dataset.body;
+        if (link) {
+          if (s.dataset.link) {
+            link.href = s.dataset.link;
+            link.textContent = s.dataset.linkLabel || "Read more";
+            link.hidden = false;
+          } else {
+            link.hidden = true;
+          }
+        }
       });
     });
   }
